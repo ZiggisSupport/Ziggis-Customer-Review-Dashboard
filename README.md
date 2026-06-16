@@ -310,7 +310,7 @@
 //   4. Append "?api=1" to the end.
 //
 // Example value:
-//   const DATA_URL_FALLBACK = 'https://script.google.com/macros/s/AKfycby…long-id…/exec?api=1';
+//   const DATA_URL_FALLBACK = 'https://script.google.com/macros/s/AKfycbwfxZYuUa4Bos_afRmMv0b2xF08Pc30y8TIcx3NucbzoaTibBUpL51HdqaZ7PqDIHb9/exec?api=1';
 //
 // If you leave it blank, the dashboard runs in DEMO DATA mode (the page
 // shows but data is sample-only). When deployed on GitHub Pages or any

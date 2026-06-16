@@ -317,7 +317,7 @@
 // other static host, this is the ONE line you need to edit.
 // =====================================================
 const _INJECTED = (typeof window !== 'undefined' && window.DATA_URL_INJECTED) ? window.DATA_URL_INJECTED : '';
-const DATA_URL_FALLBACK = '';   // ← paste your /exec?api=1 URL here
+const DATA_URL_FALLBACK = 'https://script.google.com/macros/s/AKfycby_xm8f7t9GnGydtFmue8QJMGh-azRA5bEQPWw5RU1-F8IX4PLQxx1NsESNn4aQDlCm/exec?api=1';   // ← paste your /exec?api=1 URL here
 const DATA_URL = /^https?:\/\//.test(_INJECTED) ? _INJECTED : DATA_URL_FALLBACK;
 const CACHE_TTL_MS = 5 * 60 * 1000;
 

@@ -1,5 +1,4 @@
-[Customer-Review-Dashboard.html](https://github.com/user-attachments/files/29016745/Customer-Review-Dashboard.html)
-# Ziggis-Customer-Review-Dashboard<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
